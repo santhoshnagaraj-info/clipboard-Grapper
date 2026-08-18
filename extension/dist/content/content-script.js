@@ -1,0 +1,1 @@
+(function(){function n(e){try{const t=new URL(e.trim());return t.protocol==="http:"||t.protocol==="https:"}catch{return!1}}function c(){var e;try{const t=(e=window.getSelection())==null?void 0:e.toString().trim();t&&n(t)&&chrome.runtime.sendMessage({type:"URL_COPIED",url:t,source:"content_script"}).catch(()=>{})}catch{}}document.addEventListener("copy",c,{passive:!0})})();

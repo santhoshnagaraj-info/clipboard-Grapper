@@ -1,0 +1,1 @@
+import"../assets/modulepreload-polyfill-B5Qt9EMX.js";chrome.runtime.onMessage.addListener((r,c,e)=>{if((r==null?void 0:r.type)==="READ_CLIPBOARD")return(async()=>{try{const t=await navigator.clipboard.readText();e({success:!0,text:t})}catch(t){e({success:!1,error:t.message})}})(),!0});

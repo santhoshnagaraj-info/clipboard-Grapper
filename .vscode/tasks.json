@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Extension: Build (Watch)",
+      "type": "npm",
+      "script": "dev",
+      "path": "extension/",
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "Extension: Build (Production)",
+      "type": "npm",
+      "script": "build",
+      "path": "extension/",
+      "problemMatcher": ["$tsc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Backend: Dev Server",
+      "type": "npm",
+      "script": "dev",
+      "path": "backend/",
+      "problemMatcher": ["$tsc"]
+    }
+  ]
+}
