@@ -1,0 +1,22 @@
+
+
+# -------------------------------------------------------------------
+# Node.js Dependencies
+# -------------------------------------------------------------------
+# Always ignore node_modules since it can be re-installed via npm install
+node_modules/
+
+# -------------------------------------------------------------------
+# Environment and Security
+# -------------------------------------------------------------------
+# Exclude api keys, passwords, and local secrets
+.env
+.env.local
+
+# -------------------------------------------------------------------
+# Build and Output Logs
+# -------------------------------------------------------------------
+# Ignore compile directories and log files
+dist/
+build/
+*.log
